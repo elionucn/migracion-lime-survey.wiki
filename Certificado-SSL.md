@@ -4,7 +4,7 @@ Para instalar el certificado SSL:
 1. Crear el archivo de configuración del virtualhost:
 
 ```sh
-sudo vim /etc/httpd/conf.d/<dominio>.conf
+sudo vim /etc/httpd/conf.d/<domain>.conf
 ```
 
 Agregar el contenido:
