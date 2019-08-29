@@ -21,5 +21,5 @@
 **SMTP**
 
 * Host: ses-smtp-user.20190827-113356-lime-survey
-* Usuario: Usuario: AKIAY2LM4TMJQ44DHOHX
+* Usuario: AKIAY2LM4TMJQ44DHOHX
 * Clave: BDHu/f6+4+VL/2SiOu0R5jqdfBMs6VymGejBaDNnLw2S
