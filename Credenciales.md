@@ -21,5 +21,5 @@
 **SMTP**
 
 * Host: email-smtp.us-east-1.amazonaws.com
-* Usuario: AKIAY2LM4TMJQ44DHOHX
-* Clave: BDHu/f6+4+VL/2SiOu0R5jqdfBMs6VymGejBaDNnLw2S
+* Usuario: AKIAY2LM4TMJZW473J6J
+* Clave: 7uMGxpRNQ7KYTuve8TnrPqEllfLFvbauwlwHMh9e
